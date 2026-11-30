@@ -1,10 +1,12 @@
 class Solution {
     public boolean containsDuplicate(int[] nums) {
-        Arrays.sort(nums);
-        for(int i=0;i<nums.length-1;i++){
-            if (nums[i]==nums[i+1]){
+        Set<Integer> s = new HashSet<Integer>();
+        for(int i:nums){
+            if(s.contains(i)){
                 return true;
             }
-        }return false;
+            s.add(i);
+        }
+        return false;
     }
 }
