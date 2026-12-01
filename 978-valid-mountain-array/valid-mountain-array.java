@@ -11,7 +11,5 @@ class Solution {
             r--;
         }
         return l==r && l!=0 && r!=arr.length-1;
-
-        
     }
 }
